@@ -10,3 +10,5 @@
 3. Course: COMP120 Final
 
 This project demonstrates core Git workflows.
+
+Contact: your-email@example.com
